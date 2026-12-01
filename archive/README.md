@@ -18,6 +18,7 @@ Each month page lists that month’s daily challenges and any weekly challenges 
 | [August 2026](2026/2026-08.md) | 31 | 5 |
 | [September 2026](2026/2026-09.md) | 30 | 7 |
 | [October 2026](2026/2026-10.md) | 31 | 4 |
+| [November 2026](2026/2026-11.md) | 30 | 5 |
 
 ## 2025
 
